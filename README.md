@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة lightkurve للغة APL
 
 منحنيات ضوء النجوم. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lightkurve`.
